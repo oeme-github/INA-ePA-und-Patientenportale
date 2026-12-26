@@ -131,6 +131,7 @@ Generischer Kern: siehe `dev-notes/STANDARDS.md` §4. Zusätzlich für dieses Pr
 - @KONTEXT.md — **zuerst lesen**: primäre Informationsquelle, aktueller Arbeitsstand
 - @BACKLOG.md — nur offene Aufgaben (erledigte Historie inkl. Cutover-Checkliste: `CHANGELOG.md`, bewusst nicht importiert)
 - @README.md — Projektübersicht, vollständige Team-Konventionen
+- @~/git_repos/dev-notes/STANDARDS-BETRIEB.md — Deployment, Betrieb und §3a (Projekte mit laufenden Instanzen)
 - @~/git_repos/dev-notes/STANDARDS.md — verbindlicher, projektübergreifender Arbeitsablauf
   (Hub-Regelwerk; externer Import außerhalb dieses Projekts — Claude Code zeigt beim allerersten
   Laden einen einmaligen Genehmigungsdialog, danach automatisch)
