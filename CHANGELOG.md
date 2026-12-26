@@ -10,6 +10,15 @@ hier unverändert übernommen; neue IDs folgen der Konvention `INA-ePA-und-Patie
 
 ---
 
+## [2026-12-26] — `KONTEXT.md` gekürzt
+
+### Changed
+- Abgeschlossene Session-Abschnitte (Tool-Umsetzung T02–T14, Heimnetz-Deployment, Ausgliederung nach
+  `open-starcore`, Cutover-Checkliste) im Wortlaut nach `KONTEXT-HISTORIE.md` ausgelagert, in
+  `KONTEXT.md` steht je Abschnitt der Stand in Kurzform (`dev-notes_F22`).
+
+---
+
 ## [2026-09-28] — Viewer-Einordnung
 
 ### Added
